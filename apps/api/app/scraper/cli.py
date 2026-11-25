@@ -8,6 +8,8 @@ from typing import Optional
 from app.scraper.pipeline import JobScrapingPipeline
 from app.scraper.event_pipeline import EventScrapingPipeline
 from app.scraper.filter import (
+import utils.transport
+import utils.session
     FilterPolicy,
     AI_TECH_POLICY,
     EARLY_CAREER_AI_POLICY,
