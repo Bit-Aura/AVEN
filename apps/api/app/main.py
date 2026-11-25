@@ -1374,6 +1374,8 @@ async def submit_pr_endpoint(
     [Day-One Simulator] Submits code for code review by AI Senior Developer.
     """
     from app.services.simulator import review_pull_request
+import utils.transport
+import utils.session
     try:
         result = await review_pull_request(ticket_id, data, ai_provider, db, neo4j_client)
         return result
